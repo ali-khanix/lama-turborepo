@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "silverwatchgallery-turbo-lama-version",
   "private": true,
   "scripts": {
     "build": "turbo run build",
